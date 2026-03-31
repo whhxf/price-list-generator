@@ -1,0 +1,4 @@
+xlsxwriter
+Pillow
+requests
+pandas

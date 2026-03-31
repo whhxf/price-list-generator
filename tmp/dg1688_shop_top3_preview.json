@@ -1,0 +1,72 @@
+{
+  "shop": "https://milishipin.1688.com/page/offerlist.htm?spm=a2615.7691456.wp_pc_common_topnav.0",
+  "offer_ids": [
+    "633830968371",
+    "888449405959",
+    "854143897367"
+  ],
+  "count": 51,
+  "output": "./output/dg1688_shop_top3_quote_20260327_144844.xlsx",
+  "first_rows": [
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01LwCJvx21YDbH9Ju3x_!!2209923236996-0-cib.jpg",
+      "name": "P873-①粗款金色麻花链50cm",
+      "priceCny": 8.7,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01P87CBR1fHLNqEy9k9_!!6000000003981-0-cib.jpg",
+      "name": "P873-①粗款钢色麻花链50cm",
+      "priceCny": 8.7,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01YUG30a1eNT3qfpXKh_!!6000000003859-0-cib.jpg",
+      "name": "P873-②细款金色麻花链50cm",
+      "priceCny": 7.7,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01e45W4j27XejGyMJIZ_!!6000000007807-0-cib.jpg",
+      "name": "P873-②细款钢色麻花链50cm",
+      "priceCny": 7.7,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01ABZwpZ1gLIPsRD5YL_!!6000000004125-0-cib.jpg",
+      "name": "P873-③金色侧身链40+5cm",
+      "priceCny": 4.7,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01xxK2h31zd8XnUUkaG_!!6000000006736-0-cib.jpg",
+      "name": "P873-③钢色侧身链40+5cm",
+      "priceCny": 4.7,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01sbfYgX25QD3lLAqG7_!!6000000007520-0-cib.jpg",
+      "name": "P873-④细款金色十字链40+5cm",
+      "priceCny": 4.2,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01PsbXU01Jc1ipBMr6H_!!6000000001048-0-cib.jpg",
+      "name": "P873-④细款钢色十字链40+5cm",
+      "priceCny": 4.2,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN017I8wcB1qpCQlSUDau_!!6000000005544-0-cib.jpg",
+      "name": "P873-⑤粗款金色十字链40+5cm",
+      "priceCny": 4.2,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/O1CN01iYmC2W1kRUETzf0QJ_!!6000000004680-0-cib.jpg",
+      "name": "P873-⑤粗款钢色十字链40+5cm",
+      "priceCny": 4.2,
+      "link": "https://detail.1688.com/offer/633830968371.html"
+    }
+  ]
+}

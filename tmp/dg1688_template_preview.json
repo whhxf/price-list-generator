@@ -1,0 +1,31 @@
+{
+  "url": "https://detail.1688.com/offer/623275687118.html?spm=a2615.2177701/2506.wp_pc_manual_offer_big.0",
+  "count": 4,
+  "output": "./output/dg1688_template_quote_20260331_103506.xlsx",
+  "first_rows": [
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/18042005819_296973795.jpg_sum.jpg",
+      "name": "黄色",
+      "priceCny": 7.4,
+      "link": "https://detail.1688.com/offer/623275687118.html?spm=a2615.2177701/2506.wp_pc_manual_offer_big.0"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/18042026329_296973795.jpg_sum.jpg",
+      "name": "橘色",
+      "priceCny": 7.4,
+      "link": "https://detail.1688.com/offer/623275687118.html?spm=a2615.2177701/2506.wp_pc_manual_offer_big.0"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/17969554046_296973795.jpg_sum.jpg",
+      "name": "绿色",
+      "priceCny": 7.4,
+      "link": "https://detail.1688.com/offer/623275687118.html?spm=a2615.2177701/2506.wp_pc_manual_offer_big.0"
+    },
+    {
+      "imageUrl": "https://cbu01.alicdn.com/img/ibank/17910534187_296973795.jpg_sum.jpg",
+      "name": "蓝色",
+      "priceCny": 7.4,
+      "link": "https://detail.1688.com/offer/623275687118.html?spm=a2615.2177701/2506.wp_pc_manual_offer_big.0"
+    }
+  ]
+}

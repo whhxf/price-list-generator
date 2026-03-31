@@ -1,0 +1,32 @@
+[
+  {
+    "sku": "1688-001",
+    "name": "Food Grade Silicone Spatula Set",
+    "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01silicone123456_!!2214-cib.jpg",
+    "price": 2.18,
+    "specs": "Material: Silicone; Color: Red/Yellow/Blue; Size: 28cm",
+    "moq": 500,
+    "remarks": "Food grade certification",
+    "source": "web"
+  },
+  {
+    "sku": "1688-002",
+    "name": "Stainless Steel Kitchen Knife Set",
+    "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01knife789012_!!2214-cib.jpg",
+    "price": 6.37,
+    "specs": "Material: 304 Stainless Steel; Set: 6pcs; Handle: Wood",
+    "moq": 200,
+    "remarks": "OEM available",
+    "source": "web"
+  },
+  {
+    "sku": "1688-003",
+    "name": "Non-stick Frying Pan 28cm",
+    "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01pan345678_!!2214-cib.jpg",
+    "price": 3.37,
+    "specs": "Material: Aluminum alloy; Coating: PTFE; Size: 28cm",
+    "moq": 300,
+    "remarks": "Induction compatible",
+    "source": "web"
+  }
+]
